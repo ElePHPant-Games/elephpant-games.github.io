@@ -1,0 +1,16 @@
+@media (max-width: 480px) {
+    .lang-switcher {
+        top: 1rem;
+        right: 1rem;
+    }
+
+    .container {
+        padding: 2.25rem 1.5rem;
+        border-radius: 26px;
+    }
+
+    .logo-free {
+        width: 192px;
+        height: 192px;
+    }
+}
